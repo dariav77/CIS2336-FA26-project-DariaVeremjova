@@ -26,7 +26,7 @@ CIS2336-FA26-project-DariaVeremjova/
 
 ### Prerequisites
 
-Node.js (v18+ recommended) and npm
+Node.js and npm
 
 ### Installation & Setup
 
